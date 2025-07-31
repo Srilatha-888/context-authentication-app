@@ -61,19 +61,7 @@ function Dashboard() {
             onMouseOver={(e) => e.currentTarget.style.transform = 'translateY(-5px)'}
             onMouseOut={(e) => e.currentTarget.style.transform = 'translateY(0)'}
             >
-              <div style={{
-                width: '50px',
-                height: '50px',
-                borderRadius: '50%',
-                backgroundColor: 'rgba(74, 144, 226, 0.1)',
-                display: 'flex',
-                alignItems: 'center',
-                justifyContent: 'center',
-                margin: '0 auto 15px',
-                color: 'var(--primary-color)'
-              }}>
-                <span style={{ fontSize: '24px' }}>📊</span>
-              </div>
+        
               <h3>Analytics</h3>
               <p style={{ color: '#666', fontSize: '14px' }}>View your account statistics and insights</p>
             </div>
@@ -87,19 +75,6 @@ function Dashboard() {
             onMouseOver={(e) => e.currentTarget.style.transform = 'translateY(-5px)'}
             onMouseOut={(e) => e.currentTarget.style.transform = 'translateY(0)'}
             >
-              <div style={{
-                width: '50px',
-                height: '50px',
-                borderRadius: '50%',
-                backgroundColor: 'rgba(74, 144, 226, 0.1)',
-                display: 'flex',
-                alignItems: 'center',
-                justifyContent: 'center',
-                margin: '0 auto 15px',
-                color: 'var(--primary-color)'
-              }}>
-                <span style={{ fontSize: '24px' }}>⚙️</span>
-              </div>
               <h3>Settings</h3>
               <p style={{ color: '#666', fontSize: '14px' }}>Customize your account preferences</p>
             </div>

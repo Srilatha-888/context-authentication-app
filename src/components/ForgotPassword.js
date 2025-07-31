@@ -22,8 +22,7 @@ function ForgotPassword() {
     setIsLoading(true);
     
     try {
-      // In a real app, you would make an API call here
-      // For demo, we'll just simulate sending an email
+  
       await new Promise(resolve => setTimeout(resolve, 1000));
       
       setEmailSent(true);

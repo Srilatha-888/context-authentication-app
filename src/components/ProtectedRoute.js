@@ -5,8 +5,6 @@ import { Navigate, useLocation } from "react-router-dom";
 function ProtectedRoute({ children }) {
   const { user, loading, error } = useSelector((state) => state.auth);
   const location = useLocation();
-
-  // Show loading state
   if (loading) {
     return (
       <div style={{
@@ -22,13 +20,9 @@ function ProtectedRoute({ children }) {
     );
   }
   
-  // Redirect to login if not authenticated
   if (!user) {
-    // Store the current location they were trying to access
     return <Navigate to="/" state={{ from: location }} replace />;
   }
-  
-  // If authenticated, render the children
   return children;
 }
 

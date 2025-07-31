@@ -24,8 +24,6 @@ function SignUp() {
   const handleSubmit = async (e) => {
     e.preventDefault();
     setError("");
-    
-    // Basic validation
     if (formData.password !== formData.confirmPassword) {
       setError("Passwords do not match");
       return;
@@ -39,11 +37,8 @@ function SignUp() {
     setIsLoading(true);
     
     try {
-      // In a real app, you would make an API call here
-      // For demo, we'll just simulate a successful signup
-      await new Promise(resolve => setTimeout(resolve, 1000));
       
-      // Redirect to login with success message
+      await new Promise(resolve => setTimeout(resolve, 1000));
       navigate("/?signup=success");
     } catch (err) {
       setError(err.message || "Signup failed. Please try again.");
