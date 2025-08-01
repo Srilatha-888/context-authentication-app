@@ -7,8 +7,6 @@ import SignUp from "./components/SignUp";
 import ForgotPassword from "./components/ForgotPassword";
 
 export const ToastContext = React.createContext();
-
-// Toast component
 function Toast({ message, type = 'success', onClose }) {
   useEffect(() => {
     const timer = setTimeout(() => {
@@ -66,7 +64,6 @@ function AppContent() {
   const navigate = useNavigate();
   const [toast, setToast] = useState(null);
 
-  // Handle signup success message
   useEffect(() => {
     const searchParams = new URLSearchParams(location.search);
     if (searchParams.get('signup') === 'success') {
@@ -74,7 +71,6 @@ function AppContent() {
         message: 'Sign up successful! Please log in.',
         type: 'success'
       });
-      // Clean up the URL
       navigate(location.pathname, { replace: true });
     }
   }, [location, navigate]);
